@@ -1,0 +1,24 @@
+# macOS system files
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Temporary Excel files
+~$*.xlsx
+
+# Raw datasets
+data/raw/*.csv
+
