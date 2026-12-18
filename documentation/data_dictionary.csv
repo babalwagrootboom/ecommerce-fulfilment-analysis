@@ -1,0 +1,25 @@
+Original Field,Proposed Field Name,Current Data Type,Proposed Data Type,Analytical Relevance,Non-Missing Values,Missing Values,Missing Percentage,Completeness Percentage,Distinct Values,Preliminary Validation Rule
+index,index,int64,Int64,Technical,128975,0,0.0,100.0,128975,See business data dictionary
+Order ID,order_id,str,string,Essential,128975,0,0.0,100.0,120378,Must be present; repeated IDs may be valid.
+Date,date,str,datetime64[ns],Essential,128975,0,0.0,100.0,91,Must be a valid and parseable date.
+Status,status,str,string,Essential,128975,0,0.0,100.0,13,Must map to a documented outcome classification.
+Fulfilment,fulfilment,str,string,Essential,128975,0,0.0,100.0,2,Must map to a recognised fulfilment method.
+Sales Channel ,sales_channel,str,string,Supporting,128975,0,0.0,100.0,2,See business data dictionary
+ship-service-level,ship_service_level,str,string,Essential,128975,0,0.0,100.0,2,Must map to a recognised service level.
+Style,style,str,string,Supporting,128975,0,0.0,100.0,1377,See business data dictionary
+SKU,sku,str,string,Supporting,128975,0,0.0,100.0,7195,See business data dictionary
+Category,category,str,string,Essential,128975,0,0.0,100.0,9,Must map to a recognised product category.
+Size,size,str,string,Essential,128975,0,0.0,100.0,11,Must map to a recognised product size.
+ASIN,asin,str,string,Supporting,128975,0,0.0,100.0,7190,See business data dictionary
+Courier Status,courier_status,str,string,Supporting,122103,6872,5.33,94.67,3,See business data dictionary
+Qty,qty,int64,Int64,Supporting,128975,0,0.0,100.0,10,See business data dictionary
+currency,currency,str,string,Essential,121180,7795,6.04,93.96,1,Must identify the currency for monetary analysis.
+Amount,amount,float64,Float64,Essential,121180,7795,6.04,93.96,1410,Must be numeric when present; investigate unusual values.
+ship-city,ship_city,str,string,Supporting,128942,33,0.03,99.97,8955,See business data dictionary
+ship-state,ship_state,str,string,Essential,128942,33,0.03,99.97,69,Must represent a valid region or documented unknown.
+ship-postal-code,ship_postal_code,float64,string,Conditional,128942,33,0.03,99.97,9459,See business data dictionary
+ship-country,ship_country,str,string,Supporting,128942,33,0.03,99.97,1,See business data dictionary
+promotion-ids,promotion_ids,str,string,Conditional,79822,49153,38.11,61.89,5787,See business data dictionary
+B2B,b2b,bool,boolean,Supporting,128975,0,0.0,100.0,2,See business data dictionary
+fulfilled-by,fulfilled_by,str,string,Conditional,39277,89698,69.55,30.45,1,See business data dictionary
+Unnamed: 22,unnamed_22,object,To be determined,Technical,79925,49050,38.03,61.97,1,See business data dictionary
