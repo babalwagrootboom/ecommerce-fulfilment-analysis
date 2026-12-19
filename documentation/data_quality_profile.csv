@@ -1,0 +1,25 @@
+Field,Missing Values,Missing Percentage,Non-Missing Values,Analytical Relevance
+fulfilled-by,89698,69.55,39277,Conditional
+promotion-ids,49153,38.11,79822,Conditional
+Unnamed: 22,49050,38.03,79925,Technical
+currency,7795,6.04,121180,Essential
+Amount,7795,6.04,121180,Essential
+Courier Status,6872,5.33,122103,Supporting
+ship-country,33,0.03,128942,Supporting
+ship-postal-code,33,0.03,128942,Conditional
+ship-state,33,0.03,128942,Essential
+ship-city,33,0.03,128942,Supporting
+ship-service-level,0,0.0,128975,Essential
+Style,0,0.0,128975,Supporting
+Date,0,0.0,128975,Essential
+B2B,0,0.0,128975,Supporting
+Status,0,0.0,128975,Essential
+Fulfilment,0,0.0,128975,Essential
+Sales Channel ,0,0.0,128975,Supporting
+Qty,0,0.0,128975,Supporting
+Order ID,0,0.0,128975,Essential
+ASIN,0,0.0,128975,Supporting
+Size,0,0.0,128975,Essential
+Category,0,0.0,128975,Essential
+SKU,0,0.0,128975,Supporting
+index,0,0.0,128975,Technical

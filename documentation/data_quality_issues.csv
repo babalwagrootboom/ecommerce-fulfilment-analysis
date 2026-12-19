@@ -1,0 +1,8 @@
+Issue ID,Issue,Affected Field,Affected Count,Count Unit,Severity,Business Question,Proposed Treatment,Status
+DQ01,Missing monetary amounts,Amount,7795,Records,High,BQ02,Retain missing amounts and report financial coverage.,Identified - review required
+DQ02,Potential business-level duplicates,Multiple fields,6,Candidate excess records,High,BQ01-BQ05,Investigate duplicate candidates before removal.,Identified - review required
+DQ03,Repeated order identifiers,Order ID,6846,Distinct orders,High,BQ01-BQ05,Establish separate order and order-line metrics.,Identified - review required
+DQ04,Missing courier statuses,Courier Status,6872,Records,Medium,"BQ01, BQ03, BQ05",Investigate missingness and retain unknown outcomes.,Identified - review required
+DQ05,Invalid date representations,Date,0,Records,High,BQ01,Investigate invalid dates before temporal analysis.,Not detected
+DQ06,Missing geographical information,ship-state,33,Records,Medium,BQ04,Retain records and document unknown regions.,Identified - review required
+DQ07,Potential monetary outliers,Amount,3600,Records,Medium,BQ02,Investigate unusual amounts without automatic removal.,Identified - review required
