@@ -1,0 +1,18 @@
+Action ID,Related Issue,Transformation Implemented,Before,After,Records or Fields Affected,Validation Result
+CL01,DQ15,Standardised column names to snake_case,24,24,22,Passed: unique column names
+CL02,DQ12,Renamed source index and removed unidentified technical field,24,23,2,Passed: source identifiers preserved
+CL03,DQ02,Flagged potential business-level duplicates,6,Retained for investigation,12,Passed: no unsupported record deletion
+CL04,DQ05,Converted source dates to datetime,str,datetime64[us],128975,Invalid date representations: 0
+CL05,DQ05,Converted source dates to datetime,str,datetime64[us],128975,Invalid date representations: 0
+CL06,DQ13,Preserved postal codes as text and validated format,Original postal representation,Standardised text representation,128942,Potentially malformed: 0
+CL07,DQ08,Standardised categorical whitespace and capitalisation,Original categorical representations,Consistent categorical representations,9,Review categorical cleaning summary
+CL08,DQ09,Standardised geographical labels and verified state variants,Original geographical representations,Standardised geographical representations,5,Review geographical reconciliation summary
+CL09,DQ01,Preserved missing monetary amounts,7795,7795,7795,Missing monetary values retained
+CL10,DQ04,Created unknown courier status classification,6872,0,6872,Original courier missingness preserved
+CL11,DQ06,Created geographical missingness indicators and labels,Original missing geographical values,Unknown analytical classification,33,All geographical records retained
+CL12,DQ07,Flagged potential monetary outliers using IQR,Unassessed monetary observations,Outlier indicators created,3600,No automatic outlier removal
+CL13,DQ14,Investigated zero and invalid quantities,Original quantity values,Quantity quality indicators created,12807,Original quantities retained
+CL14,DQ11,Created operational classifications and status conflict flags,13,8,220,Unmapped statuses: 0
+CL15,DQ01,Established financial eligibility indicators,18332,10766,7566,Financial coverage explicitly calculated
+CL16,DQ10,Created temporal features and reporting coverage indicators,Original date field,Derived temporal features,128975,Incomplete reporting months identified
+CL17,DQ03,Created separate order-line and order-level datasets,128975,120378,6846,Order-level aggregation completed

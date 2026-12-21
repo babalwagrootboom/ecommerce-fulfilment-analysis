@@ -1,0 +1,16 @@
+Validation Check,Passed,Result
+All source records retained,True,PASS
+Source row identifiers unique,True,PASS
+Source row identifiers preserved,True,PASS
+Order identifiers complete,True,PASS
+Order-level identifiers unique,True,PASS
+Distinct order counts reconcile,True,PASS
+Order-line counts reconcile,True,PASS
+Cancellation indicators valid,True,PASS
+Cancellation counts reconcile,True,PASS
+Cancelled source count preserved,True,PASS
+Missing monetary amounts preserved,True,PASS
+No invalid order cancellation classifications,True,PASS
+Cancelled lines do not exceed total lines,True,PASS
+Financially eligible lines reconcile,True,PASS
+No duplicate analytical column names,True,PASS

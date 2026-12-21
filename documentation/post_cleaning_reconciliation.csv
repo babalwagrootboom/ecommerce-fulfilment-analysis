@@ -1,0 +1,8 @@
+Metric,Before Cleaning,After Cleaning,Difference
+Total Records,128975,128975,0
+Total Fields,24,72,48
+Distinct Orders,120378,120378,0
+Missing Monetary Amounts,7795,7795,0
+Missing Original Courier Statuses,6872,6872,0
+Potential Excess Duplicate Records,6,6,0
+Invalid Date Representations,0,0,0

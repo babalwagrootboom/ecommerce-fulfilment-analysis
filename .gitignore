@@ -23,3 +23,22 @@ venv/
 data/raw/*.csv
 
 .venv_backup/
+
+# Raw datasets
+data/raw/*.csv
+
+# Processed datasets
+data/processed/*.csv
+
+# Python virtual environment
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Analytical database files
+*.duckdb
+*.duckdb.wal
+
+# macOS system files
+.DS_Store
