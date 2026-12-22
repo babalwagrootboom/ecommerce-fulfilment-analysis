@@ -1,0 +1,25 @@
+Granularity,Metric,Result
+Order,Total_Orders,120378.0
+Order,Eligible_Orders,120378.0
+Order,Fully_Cancelled_Orders,17185.0
+Order,Partially_Cancelled_Orders,0.0
+Order,Any_Cancelled_Orders,17185.0
+Order,Not_Currently_Cancelled_Orders,103193.0
+Order,Unknown_Orders,0.0
+Order,Full_Cancellation_Rate_Pct,14.275864360597451
+Order,Partial_Cancellation_Rate_Pct,0.0
+Order,Any_Cancellation_Rate_Pct,14.275864360597451
+Order,Classification_Coverage_Pct,100.0
+Source Record,Total_Records,128975.0
+Source Record,Eligible_Records,128975.0
+Source Record,Cancelled_Records,18332.0
+Source Record,Unknown_Records,0.0
+Source Record,Cancellation_Rate_Pct,14.213607288234154
+Source Record,Classification_Coverage_Pct,100.0
+Cancelled Source Record,Cancelled Source Records,18332.0
+Cancelled Source Record,Available Monetary Amounts,10766.0
+Cancelled Source Record,Missing Monetary Amounts,7566.0
+Cancelled Source Record,Financially Eligible Records,10766.0
+Cancelled Source Record,Financially Ineligible Records,7566.0
+Cancelled Source Record,Monetary Coverage Pct,58.72790748418066
+Cancelled Source Record,Financial Eligibility Coverage Pct,58.72790748418066

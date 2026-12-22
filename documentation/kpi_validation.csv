@@ -1,0 +1,21 @@
+Validation Check,Passed,Result
+Order classifications reconcile,True,PASS
+Any cancellation count reconciles,True,PASS
+Eligible orders reconcile,True,PASS
+Eligible source records reconcile,True,PASS
+Cancelled source records reconcile,True,PASS
+Order cancellation rates reconcile,True,PASS
+Fulfilment source volumes reconcile,True,PASS
+Fulfilment cancellation volumes reconcile,True,PASS
+Fulfilment order volumes reconcile,True,PASS
+Category cancellation volumes reconcile,True,PASS
+SKU cancellation volumes reconcile,True,PASS
+Regional cancellation volumes reconcile,True,PASS
+Monthly source volumes reconcile,True,PASS
+Monthly order volumes reconcile,True,PASS
+Financial eligibility reconciles,True,PASS
+Financial coverage counts reconcile,True,PASS
+Financial eligibility does not exceed cancellations,True,PASS
+Category cancellation contribution reconciles,True,PASS
+Incomplete months excluded from MoM growth,True,PASS
+KPI identifiers unique,True,PASS

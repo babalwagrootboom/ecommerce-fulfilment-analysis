@@ -1,0 +1,26 @@
+Dataset,Metric,Valid Percentage Range
+Order KPIs,Full_Cancellation_Rate_Pct,True
+Order KPIs,Partial_Cancellation_Rate_Pct,True
+Order KPIs,Any_Cancellation_Rate_Pct,True
+Order KPIs,Classification_Coverage_Pct,True
+Source-record KPIs,Cancellation_Rate_Pct,True
+Source-record KPIs,Classification_Coverage_Pct,True
+Fulfilment orders,Full_Cancellation_Rate_Pct,True
+Fulfilment orders,Partial_Cancellation_Rate_Pct,True
+Fulfilment orders,Any_Cancellation_Rate_Pct,True
+Fulfilment orders,Classification_Coverage_Pct,True
+Fulfilment records,Cancellation_Rate_Pct,True
+Fulfilment records,Classification_Coverage_Pct,True
+Fulfilment records,Cancellation_Contribution_Pct,True
+Categories,Cancellation_Rate_Pct,True
+Categories,Classification_Coverage_Pct,True
+Categories,Cancellation_Contribution_Pct,True
+Categories,Rate_Benchmark_Pct,True
+SKUs,Cancellation_Rate_Pct,True
+SKUs,Classification_Coverage_Pct,True
+SKUs,Cancellation_Contribution_Pct,True
+SKUs,Rate_Benchmark_Pct,True
+Regions,Cancellation_Rate_Pct,True
+Regions,Classification_Coverage_Pct,True
+Regions,Cancellation_Contribution_Pct,True
+Regions,Rate_Benchmark_Pct,True
