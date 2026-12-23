@@ -85,6 +85,20 @@ Performance indicators are organised into six analytical categories:
 5. Temporal performance.
 6. Financial exposure.
 
+### Business Question Alignment
+
+All analytical metrics are aligned with the five primary
+business questions defined in the business requirements.
+
+Financial exposure is addressed under BQ02, fulfilment
+performance under BQ03, product category, size and
+geographical performance under BQ04, and shipping service
+performance under BQ05.
+
+The exploratory data analysis stage supplements the
+existing KPI framework with distinct-order operational
+outcome indicators and product-size performance indicators.
+
 ### 7.1 Primary Cancellation Metrics
 
 | KPI | Calculation |
