@@ -35,14 +35,8 @@
 | BQ01 | What percentage of orders are cancelled, returned or otherwise unsuccessful? | 14.28% of distinct orders were fully cancelled, 1.54% had recorded return-to-seller outcomes, 0.11% had returns in progress and 0.01% had other unsuccessful fulfilment outcomes. Overall, 15.83% had at least one recorded unsuccessful outcome, including cancellations. | Establish operational performance benchmarks. |
 | BQ02 | What is the recorded order value associated with cancelled orders? | INR 6,919,284.30, with financial eligibility coverage of 58.73%. | Prioritise investigation of cancellation-related financial exposure. |
 | BQ03 | How do cancellation and return rates differ between fulfilment methods? | Merchant fulfilment recorded a cancellation rate of 17.54% and a return-to-seller share of 5.09%, compared with 12.86% and 0.00%, respectively, for Amazon fulfilment. | Investigate fulfilment performance differences and improve operational reporting. |
-| BQ04 | Which product categories, sizes and regions have the highest cancellation rates? | Set and kurta products, selected high-risk sizes and regional classifications including Himachal Pradesh, Mizoram and Kerala. XS (16.70%), S (15.17%) and M (14.86%) exceeded
-the overall cancellation benchmark of 14.21%.
-Size M recorded the greatest cancellation volume
-(3,375 source records). | Prioritise product and regional operational investigation. |
-| BQ05 | How do operational outcomes differ across shipping service levels? | Standard shipping exhibited a higher aggregate cancellation rate, but the relationship differed within Amazon fulfilment. Standard shipping recorded 71.28% confirmed deliveries
-and 4.84% returns to seller, while expedited shipping
-recorded 86.64% unconfirmed deliveries. Differences in
-reporting practices limit direct performance comparisons. | Investigate shipping service performance while accounting for fulfilment composition. |
+| BQ04 | Which product categories, sizes and regions have the highest cancellation rates? | Set (14.59%) and Kurta (14.55%) were the highest-ranked eligible categories. XS (16.70%), S (15.17%) and M (14.86%) exceeded the overall source-record cancellation benchmark. Himachal Pradesh (18.53%), Mizoram (18.42%) and Kerala (17.84%) were the highest-ranked eligible regions. | Prioritise product and regional operational investigation. |
+| BQ05 | How do operational outcomes differ across shipping service levels? | Standard shipping recorded a cancellation rate of 17.16%, a return-to-seller share of 4.94% and a recorded unsuccessful outcome share of 22.15% at order level, compared with 12.97%, 0.00% and 12.97% for expedited shipping, respectively. The cancellation relationship differed within Amazon fulfilment at source-record level. | Investigate shipping service performance while accounting for fulfilment composition. |
 
 ## 4. Priority Operational Segments
 
