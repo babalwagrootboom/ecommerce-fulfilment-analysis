@@ -1,0 +1,16 @@
+Validation Check,Passed
+Category records reconcile,True
+Category cancellations reconcile,True
+Size records reconcile,True
+Size cancellations reconcile,True
+SKU cancellations reconcile,True
+Regional cancellations reconcile,True
+Category-size cancellations reconcile,True
+Distinct-order outcome dataset reconciles,True
+Distinct-order outcome identifiers are unique,True
+Order cancellation flags reconcile,True
+Combined unsuccessful outcomes include cancellations,True
+Order outcome percentages within valid range,True
+Pareto percentages reconcile,True
+Financial record count reconciles,True
+Recorded INR financial amount reconciles,True
