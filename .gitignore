@@ -42,3 +42,8 @@ data/processed/*.csv
 
 # macOS system files
 .DS_Store
+
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm

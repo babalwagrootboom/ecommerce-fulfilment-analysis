@@ -1,0 +1,26 @@
+Validation Check,Passed,Stage
+Expected distinct-order count,True,Pre-import
+Expected source-record count,True,Pre-import
+Unique order identifiers,True,Pre-import
+Unique source-record identifiers,True,Pre-import
+Order identifiers are not missing,True,Pre-import
+All order-line identifiers have parent orders,True,Pre-import
+Source-record counts reconcile,True,Pre-import
+Cancellation counts reconcile,True,Pre-import
+Order count reconciles,True,Database integrity
+Source-record count reconciles,True,Database integrity
+Order identifiers are unique,True,Database integrity
+Source-record identifiers are unique,True,Database integrity
+No orphan order lines,True,Database integrity
+Order-line counts reconcile for each order,True,Database integrity
+Cancelled source records reconcile,True,Database integrity
+Fully cancelled orders reconcile,True,Database integrity
+Missing monetary amounts preserved,True,Database integrity
+Financially eligible cancelled records reconcile,True,Database integrity
+Monetary amounts retain numeric storage,True,Database integrity
+Foreign key integrity,True,Database integrity
+SQLite database integrity,True,Database integrity
+Order outcome view preserves order granularity,True,SQL views
+Order outcome identifiers are unique,True,SQL views
+Cancelled source-record view reconciles,True,SQL views
+Combined unsuccessful order outcomes reconcile,True,SQL views

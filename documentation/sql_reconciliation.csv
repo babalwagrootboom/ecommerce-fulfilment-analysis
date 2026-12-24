@@ -1,0 +1,15 @@
+Reconciliation Check,Passed,Details
+Overall order outcomes,True,SQL and Python results reconcile
+Fulfilment order outcomes,True,SQL and Python results reconcile
+Shipping service order outcomes,True,SQL and Python results reconcile
+Category performance,True,SQL and Python results reconcile
+Size performance,True,SQL and Python results reconcile
+Region performance,True,SQL and Python results reconcile
+Financial exposure by currency,True,SQL and Python results reconcile
+Financial coverage by fulfilment,True,SQL and Python results reconcile
+Product category-size interaction,True,SQL and Python results reconcile
+Observed fulfilment-service combinations,True,SQL and Python results reconcile
+Regional fulfilment comparisons,True,SQL and Python results reconcile
+SKU cancellation performance,True,SQL and Python results reconcile
+SKU Pareto threshold,True,Number of SKUs accounting for at least 80% of cancellations reconciles
+Monthly order performance,True,SQL and Python results reconcile
