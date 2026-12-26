@@ -1,0 +1,9 @@
+Hypothesis_ID,Test,Test_Statistic,Degrees_Of_Freedom,P_Value,Granularity,Eligible_Records,Distinct_Order_Clusters,Grouping_Field,Outcome,Eligible_Groups,Excluded_Records,Reference_Group,Investigation,Adjusted_P_Value,Reject_Null,Decision
+HT01,Chi-square,455.10247471947514,1,5.593577182903286e-101,Distinct order,120378,120378,,,,,,Overall fulfilment association,3.9155040280323003e-100,True,Reject null hypothesis
+HT02,Chi-square,370.6553515617535,1,1.3474234288690172e-82,Distinct order,120378,120378,,,,,,Overall shipping service association,8.084540573214103e-82,True,Reject null hypothesis
+HT03,Chi-square,70.67813625470973,1,4.205272012619878e-17,Distinct order,84002,84002,,,,,,Shipping service within Amazon,8.410544025239756e-17,True,Reject null hypothesis
+HT04,Chi-square,128.39352909022304,1,9.205530740736953e-30,Distinct order,37456,37456,,,,,,Fulfilment within standard shipping,4.6027653703684764e-29,True,Reject null hypothesis
+HT05,Order-clustered Wald chi-square,56.30533594469737,7,8.213703488029602e-10,"Source record, clustered by order",128972,120377,category,is_cancelled,8.0,3.0,set,Product category association,8.213703488029602e-10,True,Reject null hypothesis
+HT06,Order-clustered Wald chi-square,126.36389419154379,10,2.573444431344326e-22,"Source record, clustered by order",128975,120378,size,is_cancelled,11.0,0.0,m,Product size association,1.0293777725377305e-21,True,Reject null hypothesis
+HT07,Order-clustered Wald chi-square,184.7669673608757,35,2.8990814028327825e-22,"Source record, clustered by order",128926,120335,ship_state_analysis,is_cancelled,36.0,49.0,maharashtra,Geographical association,1.0293777725377305e-21,True,Reject null hypothesis
+HT08,Order-clustered Wald chi-square,990.2028968941554,1,2.4199892277323423e-217,"Source record, clustered by order",18332,17185,fulfilment,cancelled_financial_eligible_flag,2.0,0.0,amazon,Financial eligibility association,1.9359913821858738e-216,True,Reject null hypothesis

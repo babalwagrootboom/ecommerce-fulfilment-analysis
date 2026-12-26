@@ -1,0 +1,24 @@
+Validation Check,Passed,Stage
+Unique order identifiers,True,Baseline validation
+Unique source record identifiers,True,Baseline validation
+Expected order count,True,Baseline validation
+Expected source record count,True,Baseline validation
+Expected fully cancelled orders,True,Baseline validation
+Expected cancelled source records,True,Baseline validation
+All source records have parent orders,True,Baseline validation
+Valid financial eligibility flags,True,Baseline validation
+Valid order dates,True,Baseline validation
+Eight distinct hypotheses evaluated,True,Statistical validation
+Unadjusted p-values are valid,True,Statistical validation
+Adjusted p-values are valid,True,Statistical validation
+Holm-adjusted p-values are not below raw p-values,True,Statistical validation
+Hypothesis decisions reconcile,True,Statistical validation
+Overall fulfilment sample reconciles,True,Statistical validation
+Rate difference confidence intervals are valid,True,Statistical validation
+Relative risk confidence intervals are valid,True,Statistical validation
+Four clustered hypothesis tests completed,True,Statistical validation
+Financial eligibility count reconciles,True,Statistical validation
+Adjusted model population reconciles,True,Statistical validation
+Adjusted odds ratio intervals are valid,True,Statistical validation
+Sensitivity baseline reconciles,True,Statistical validation
+Sensitivity population counts reconcile,True,Statistical validation
