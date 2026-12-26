@@ -298,7 +298,7 @@ Detailed validation results are available in `kpi_validation.csv` and `kpi_perce
 | Pandas | Data manipulation and grouped performance metrics |
 | NumPy | Numerical calculations and analytical conditions |
 | Jupyter Notebook | Reproducible analytical workflows |
-| DuckDB | Subsequent SQL analysis and metric validation |
+| SQLite | SQL analysis and metric validation |
 | Matplotlib and Seaborn | Exploratory visualisation |
 | SciPy and Statsmodels | Subsequent statistical investigation |
 | Plotly and Streamlit | Subsequent interactive dashboard development |
@@ -312,7 +312,28 @@ The KPI development notebook, `04_kpi_development.ipynb`, establishes the baseli
 
 Subsequent analytical stages will apply the documented metric definitions consistently.
 
-## 18. Methodological Conclusion
+## 18. Business Interpretation and Recommendation Development
+
+Validated descriptive, SQL and statistical findings were
+translated into business recommendations.
+
+Recommendation priorities were established using cancellation
+rates, absolute cancellation volumes, statistical evidence,
+recorded monetary exposure and data quality considerations.
+
+A proposed implementation roadmap and performance measurement
+framework were developed to support operational investigation
+and continuous monitoring.
+
+Recommendations were treated as hypotheses for business
+evaluation rather than established causal interventions.
+
+Detailed findings and recommendations are documented in:
+
+- `reports/executive_summary.md`
+- `reports/business_recommendations.md`
+
+## 19. Methodological Conclusion
 
 The analytical methodology establishes a consistent framework for evaluating e-commerce order cancellations and fulfilment performance.
 
