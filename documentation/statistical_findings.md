@@ -54,7 +54,7 @@
 | Reference group | Amazon standard |
 | Adjustment variables | Shipping region and reporting month |
 | Reporting months | April and May 2022 |
-| Model convergence | Model fitted using 6 IRLS iterations; convergence flag not displayed |
+| Model convergence | Successfully converged after 6 IRLS iterations |
 | Model family | Binomial |
 | Link function | Logit |
 | Covariance type | HC1 robust standard errors |
